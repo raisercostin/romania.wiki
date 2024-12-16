@@ -1,1 +1,1 @@
-[Contributor](https://www.facebook.com/Contributor-135150957312186/) at [Republica](www.republica.ro), [Jurnalist de investigație](https://www.facebook.com/Jurnalist-de-investiga%C8%9Bie-640346959920037/) at [Investigatoria](https://www.facebook.com/investigatoria) and [fondator](https://www.facebook.com/fondator-164768454188162/) at [Media Quality](https://www.facebook.com/MediaQualityRomania)
+Contributor at [[Republica]], Jurnalist de investigație at [[Investigatoria]] and fondator at [Media Quality](https://www.facebook.com/MediaQualityRomania)
